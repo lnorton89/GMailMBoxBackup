@@ -30,10 +30,10 @@ python backup.py [OPTIONS]
 ```
 
 ### Options Arguments
-- `--creds-file "my_creds.json"`: path to Google OAuth client secret JSON (default: `creds.json`)
-- `--email "hunter2@gmail.com"`: Gmail address to back up (optional as script will prompt you)
-- `--backup-dir "my_backup_folder"`: directory to store mbox files (default: `gmail_mbox_backup`)
-- `--batch-size 500`: number of messages to fetch in each batch (default: `100`)
+- `--creds-file`: path to Google OAuth client secret JSON (default: `creds.json`)
+- `--email`: Gmail address to back up (optional as script will prompt you)
+- `--backup-dir`: directory to store mbox files (default: `gmail_mbox_backup`)
+- `--batch-size`: number of messages to fetch in each batch (default: `500`)
 - `--verbose`: enable detailed output
 
 Backup directory will be created if it does not exist. If it exists, the script prompts before overwriting.
